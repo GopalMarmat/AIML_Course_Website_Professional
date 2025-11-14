@@ -1,0 +1,1 @@
+export default function BlogCard({post}){ return (<div className="glass p-4"><h3 className="font-semibold text-white">{post.title}</h3><p className="text-slate-300 mt-2 text-sm">{post.excerpt}</p></div>); }
