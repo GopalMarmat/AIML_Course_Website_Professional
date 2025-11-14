@@ -1,0 +1,1 @@
+Replace with profile.jpg (600x600) and hero-ai.png for hero illustration if desired.

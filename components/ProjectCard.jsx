@@ -1,0 +1,1 @@
+export default function ProjectCard({project}){ if(!project) return null; return (<div className="p-6 bg-white/6 rounded-xl"><h3 className="text-xl font-bold text-white">{project.title}</h3><p className="text-gray-300 mt-2">{project.description}</p><div className="mt-3 text-sm text-gray-300">Tech: {(project.tech||[]).join(', ')}</div></div>); }
